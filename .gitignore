@@ -1,0 +1,6 @@
+venv/
+.env
+chroma_jd_db/
+__pycache__/
+hf_cache/
+*.xlsx
